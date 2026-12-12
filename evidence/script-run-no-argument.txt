@@ -1,0 +1,29 @@
+# Lab 8 -- bandit.sh refuses bad arguments; Git Bash on the host laptop, 13.12.2026 02:31
+$ ./scripts/bandit.sh
+bandit.sh: expected exactly one argument, the level number; got 0.
+usage: bandit.sh <level>   (level is a number from 0 to 34)
+exit code: 2
+
+$ ./scripts/bandit.sh abc
+bandit.sh: 'abc' is not a level number. Use digits only, e.g. 5.
+usage: bandit.sh <level>   (level is a number from 0 to 34)
+exit code: 2
+D
+$ ./scripts/bandit.sh -5
+bandit.sh: '-5' is not a level number. Use digits only, e.g. 5.
+usage: bandit.sh <level>   (level is a number from 0 to 34)
+exit code: 2
+
+$ ./scripts/bandit.sh 3.5
+bandit.sh: '3.5' is not a level number. Use digits only, e.g. 5.
+usage: bandit.sh <level>   (level is a number from 0 to 34)
+exit code: 2
+
+$ ./scripts/bandit.sh 99
+bandit.sh: level 99 does not exist; Bandit goes from 0 to 34.
+exit code: 2
+
+$ ./scripts/bandit.sh 5 6
+bandit.sh: expected exactly one argument, the level number; got 2.
+usage: bandit.sh <level>   (level is a number from 0 to 34)
+exit code: 2

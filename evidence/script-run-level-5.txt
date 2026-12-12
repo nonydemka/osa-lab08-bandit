@@ -1,0 +1,18 @@
+# Lab 8 -- a real run of scripts/bandit.sh against level 5, Git Bash on the host laptop, 13.12.2026
+# The password was typed at the SSH prompt; SSH does not echo it, so it is not in this text.
+# The long OverTheWire welcome banner is shortened to [...].
+
+$ ./scripts/bandit.sh 5
+Connecting to level 5 as bandit5 on bandit.labs.overthewire.org:2220 ...
+                      This is an OverTheWire game server.
+            More information on http://www.overthewire.org/wargames
+
+backend: gibson-1
+bandit5@bandit.labs.overthewire.org's password:
+[... OverTheWire welcome banner and rules ...]
+
+bandit5@bandit:~$ whoami; pwd; date
+bandit5
+/home/bandit5
+Sat Dec 12 09:54:08 PM UTC 2026
+bandit5@bandit:~$
