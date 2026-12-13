@@ -1,13 +1,12 @@
 # Lab 8 -- Bandit 0-12, and your first bash script
 
-> **Status: done (13.12.2026)** -- levels 0-12 played, the script run for real on level 5,
+> **Status: done** -- levels 0-12 played, the script run for real on level 5,
 > refusal and ShellCheck evidence in `evidence/`.
 > **No passwords in this file or anywhere in the repo** -- an academic integrity
 > matter. Each row is the command and one sentence of reasoning.
 
 Pair: <Surname> / <Partner>  Driver first half: <Surname>
 Machine: host laptop (Git Bash) -> `bandit.labs.overthewire.org:2220`
-Date: 12.12.2026 -- 13.12.2026
 
 ## Levels
 
@@ -47,7 +46,7 @@ It refuses, with exit code 2 and a message, when the argument is missing,
 is not a number, or is above the last level. `07` is read as 7, not as octal.
 `BANDIT_DRY_RUN=1` prints the ssh command without connecting.
 
-Tested 12.12.2026:
+Tested:
 
 ```
 $ ./bandit.sh
@@ -90,7 +89,7 @@ From the levels:
 - **Level 12: an extra `xxd -r` with no file** just sat waiting for keyboard input, the
   same trap as `cat -` on level 1 -- Ctrl+C.
 
-From the script: a leading zero. Checked on 13.12 in Git Bash: `level=08; echo $((level))`
+From the script: a leading zero. Checked in Git Bash: `level=08; echo $((level))`
 fails with `08: value too great for base`, because bash reads a number starting with 0
 as **octal** (and `07` only works by luck). The script therefore uses `$((10#$level))`,
 which forces base 10. A negative number (`-5`) and a decimal (`3.5`) never reach that
